@@ -2,7 +2,7 @@ This documentation provides useful information for engineers developing the prod
 
 ## Contributing
 
-Refer to our [Contributing guide](CONTRIBUTING.md).
+Refer to our [Contributing guide](https://github.com/alphagov/re-build-systems/blob/master/CONTRIBUTING.md).
 
 ## Build Tools Team configuration
 
