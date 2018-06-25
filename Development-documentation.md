@@ -1,4 +1,8 @@
-This documentation provides useful information for engineers developing the product. While the main README.md of the repository provides all the steps to provision the infrastructure, that is more geared towards the end-user. Therefore, we need another place for tips, shortcuts, ... that may be useful to the development team. This document is that.
+This documentation provides useful information for engineers developing the product. 
+
+## Contributing
+
+Refer to our [Contributing guide](CONTRIBUTING.md).
 
 ## Build Tools Team configuration
 
