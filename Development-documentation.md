@@ -19,7 +19,7 @@ This section is relevant only if you are interested in developing this project.
 
 You need `docker` >= `v18.03.0`.
 
-These commands provision a Docker container running Jenkins on your laptop.
+These commands provision a Docker container running Jenkins on your laptop. These commands should be run from the base folder of this repository.
 
 ```
 cd docker
